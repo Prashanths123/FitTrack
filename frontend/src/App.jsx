@@ -7,6 +7,8 @@ import Dashboard from "./pages/Dashboard";
 import Workout from "./pages/Workout";
 import Profile from "./pages/Profile";
 
+
+
 function App() {
   return (
     <BrowserRouter>
