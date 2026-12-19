@@ -1,11 +1,18 @@
+# Dependencies
 node_modules/
+
+# Environment files (never commit secrets)
 .env
 .env.*
 !.env.example
+
+# Build output / logs / coverage
 dist/
 build/
 coverage/
 *.log
+
+# OS / editor
 .DS_Store
 .vscode/
 .idea/
