@@ -6,6 +6,17 @@ meta {
 
 post {
   url: http://localhost:5000/api/auth/signup
-  body: none
+  body: json
   auth: inherit
+}
+
+body:json {
+  {
+    "name": "Test User",
+    "email": "test@example.com",
+    "password": "secret123",
+    "height": 170,
+    "weight": 65,
+    "goal": "Gain Strength"
+  }
 }
